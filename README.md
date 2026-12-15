@@ -33,8 +33,15 @@ Due cards rated 1 to 3 come first, then stronger ones that are twice overdue, th
 flutter build apk --release --target-platform android-arm64   # build/app/outputs/flutter-apk/app-release.apk
 ```
 
-Release builds are signed with the debug key for now. `flutter test` fails to load from a path containing an
-apostrophe, so run it from a copy elsewhere.
+Release builds sign with Second Thought's own key when `android/key.properties` exists, otherwise with the debug
+key. `flutter test` fails to load from a path containing an apostrophe, so run it from a copy elsewhere.
+
+## Getting the APK
+
+Every push to `main` runs `.github/workflows/android.yml`, which tests and builds the app and replaces the
+**android-latest** pre-release on GitHub. On the phone, download `Second-Thought-android-arm64.apk` from that release
+and open it. It signs with the `ANDROID_KEYSTORE` (base64 keystore, alias `second-thought`) and `ANDROID_KEY_PASSWORD`
+secrets; without them it uses a throwaway debug key, and those builds won't install over each other.
 
 Card list based on School of Thought's [fallacy](https://yourlogicalfallacyis.com) and
 [bias](https://www.yourbias.is) decks, CC BY-NC.
