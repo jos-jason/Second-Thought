@@ -126,7 +126,7 @@ class WeakSpotsScreen extends StatelessWidget {
                             subtitle: Text(item.side.label, style: nunito(14, color: BColors.ink)),
                             trailing: Text(
                               '${store.ratingOf(item)}',
-                              style: nunito(20, weight: FontWeight.w800, color: BColors.orange),
+                              style: nunito(20, weight: FontWeight.w800, color: BColors.red),
                             ),
                             onTap: () =>
                                 Navigator.of(context).push(MaterialPageRoute(builder: (_) => _CardScreen(item.card))),

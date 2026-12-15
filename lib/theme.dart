@@ -7,7 +7,8 @@ abstract final class BColors {
   static const cream = Color(0xFFF5F0E8);
   static const teal = Color(0xFF59ABA3);
   static const dark = Color(0xFF333333);
-  static const orange = Color(0xFFD88A1A); // the Browser's settings gear; here it marks weak cards
+  static const orange = Color(0xFFD88A1A); // the Browser's settings gear; here it marks shaky cards
+  static const red = Color(0xFFC8553D); // weak cards
   static const field = Color(0xFFF0EBE0);
   static const bar = Color(0xFFF7F5F0);
   static const goFrom = Color(0xFF80C7C7);

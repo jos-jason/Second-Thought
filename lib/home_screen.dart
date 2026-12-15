@@ -128,8 +128,8 @@ class _Mastery extends StatelessWidget {
     }
     final parts = [
       ('Strong', strong, BColors.teal),
-      ('Shaky', shaky, BColors.sparkle),
-      ('Weak', weak, BColors.orange),
+      ('Shaky', shaky, BColors.orange),
+      ('Weak', weak, BColors.red),
       ('New', pool.length - strong - shaky - weak, BColors.track),
     ];
     return Column(
