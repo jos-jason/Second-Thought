@@ -54,14 +54,21 @@ class HomeScreen extends StatelessWidget {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(24, 0, 24, 24),
           children: [
-            CustomPaint(
-              painter: const GappedBorderPainter(radius: 18),
-              child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 36, horizontal: 16),
-                child: Text('Second Thought', textAlign: TextAlign.center, style: velvet(30)),
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 24),
+              child: Column(
+                children: [
+                  Text('Second Thought', textAlign: TextAlign.center, style: velvet(30)),
+                  const SizedBox(height: 6),
+                  Text(
+                    'Critical thinking flashcards',
+                    textAlign: TextAlign.center,
+                    style: nunito(16, color: BColors.ink),
+                  ),
+                ],
               ),
             ),
-            const SizedBox(height: 32),
+            const SizedBox(height: 8),
             const SectionHeader('Deck'),
             ui.Choices<Category?>(
               options: {null: 'All', for (final c in Category.values) c: c.label},
@@ -77,9 +84,15 @@ class HomeScreen extends StatelessWidget {
             const SizedBox(height: 28),
             _Mastery(pool: pool, store: store),
             const SizedBox(height: 28),
-            ui.GoButton(
-              'Study',
-              onTap: () => _open(context, StudyScreen(store: store, pool: pool)),
+            CustomPaint(
+              painter: const GappedBorderPainter(radius: 37),
+              child: Padding(
+                padding: const EdgeInsets.all(10),
+                child: ui.GoButton(
+                  'Study',
+                  onTap: () => _open(context, StudyScreen(store: store, pool: pool)),
+                ),
+              ),
             ),
             const SizedBox(height: 16),
             _Link(
