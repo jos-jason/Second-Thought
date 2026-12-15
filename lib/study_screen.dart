@@ -9,7 +9,7 @@ import 'widgets.dart' as ui;
 
 const sessionLength = 20;
 const _ratingLabels = ['No idea', 'Barely', 'Sort of', 'Good', 'Nailed it'];
-const _ratingColors = [BColors.orange, Color(0xFFC9A04A), Color(0xFF8FB89A), BColors.trail, BColors.teal];
+const _ratingColors = [BColors.red, Color(0xFFC9A04A), Color(0xFF8FB89A), BColors.trail, BColors.teal];
 
 /// A run of cards: read the front, flip, rate yourself, repeat.
 class StudyScreen extends StatefulWidget {
