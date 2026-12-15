@@ -137,6 +137,11 @@ class CardDetails extends StatelessWidget {
       _part('Catch it', card.catchIt),
       _part('Not to be confused with', card.notToBeConfusedWith),
       if (card.evidence != null) _part('Evidence', card.evidence!),
+      if (card.source != null) ...[
+        const SizedBox(height: 8),
+        Text(card.source!, style: nunito(14, color: BColors.ink)),
+      ],
+      if (card.sourceUrl != null) SelectableText(card.sourceUrl!, style: nunito(12, color: BColors.teal)),
       if (scenario) _part('Spot it', card.spotIt),
     ],
   );

@@ -6,6 +6,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:second_thought/cards.dart';
 import 'package:second_thought/main.dart';
 import 'package:second_thought/study.dart';
+import 'package:second_thought/widgets.dart' show CardDetails;
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -110,5 +111,16 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Drill these'), findsOneWidget);
     expect(tester.takeException(), isNull);
+  });
+
+  testWidgets('a bias card shows where to check its label', (tester) async {
+    final card = cards.firstWhere((c) => c.name == 'Anchoring');
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(body: SingleChildScrollView(child: CardDetails(card))),
+      ),
+    );
+    expect(find.text(card.source!), findsOneWidget);
+    expect(find.text(card.sourceUrl!), findsOneWidget);
   });
 }
