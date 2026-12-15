@@ -10,10 +10,12 @@
   - *Solid*: widely reproduced, or simply a point of logic or statistics.
   - *Mixed*: real in some settings, but weaker or narrower than its reputation.
   - *Disputed*: researchers disagree about whether it is what it claims to be.
+  - *Thin*: plausible, but little independent checking turned up.
+- **Source** (biases only) is where to look to check the label.
 
 The list of names starts from School of Thought's 24 fallacies (yourlogicalfallacyis.com) and 24 biases (yourbias.is), CC BY-NC. The wording here is new. I left out three of their biases (placebo effect, bystander effect, pessimism bias) and added other traps.
 
-Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bias were checked by search; the rest are from general knowledge.
+Evidence labels and sources were checked in December 2026 from search summaries and abstracts, not by reading each paper in full.
 
 ---
 
@@ -252,7 +254,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Searching "why my plan is good" and stopping at the first page that agrees.
 - **Catch it:** Ask what you would expect to see if you were wrong, then look for it.
 - **Not to be confused with:** Motivated reasoning, the wanting that often drives it.
-- **Evidence:** Solid
+- **Evidence:** Solid. Strength varies with the topic and your motives.
+- **Source:** Hart and others 2009, meta-analysis of selective exposure <https://pubmed.ncbi.nlm.nih.gov/19586162/>
 - **Spot it:** "I knew he was careless. I noted all three of his mistakes this month. His good work? Can't recall any."
 
 ### Motivated reasoning
@@ -260,7 +263,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Accepting a study praising coffee at a glance, picking apart one that doesn't.
 - **Catch it:** Ask whether you would accept this method if it pointed the other way.
 - **Not to be confused with:** Confirmation bias, which can happen even when you have nothing at stake.
-- **Evidence:** Mixed
+- **Evidence:** Mixed. Hard to tell apart from reasonably starting with different prior beliefs.
+- **Source:** Tappin, Pennycook and Rand 2020, on how it has been tested
 - **Spot it:** "That poll has my side ahead, great. This one has us behind, so let me check its sample very carefully."
 
 ### Belief bias
@@ -268,7 +272,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Accepting a broken proof because the answer sounds right.
 - **Catch it:** Ask two separate questions: is it true, and does it follow?
 - **Not to be confused with:** Confirmation bias, which is about gathering evidence.
-- **Evidence:** Solid
+- **Evidence:** Solid. Why it happens is still argued over.
+- **Source:** Trippas and others 2018, meta-analysis <https://link.springer.com/10.3758/s13423-018-1460-7>
 - **Spot it:** "Roses need water, and these need water, so these are roses. Yes, that checks out, they're clearly roses."
 
 ### Backfire effect
@@ -277,6 +282,7 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Catch it:** Don't assume it. Corrections usually help at least a little.
 - **Not to be confused with:** Reactance, which is pushing back against being told what to do.
 - **Evidence:** Disputed. Large studies rarely find it.
+- **Source:** Wood and Porter 2019, The Elusive Backfire Effect <https://www.doi.org/10.1007/s11109-018-9443-y>
 - **Spot it:** "After I showed him the official numbers, he became even more certain they were hiding something."
 
 ### Survivorship bias
@@ -284,7 +290,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Copying the habits of rich dropouts without counting the broke ones.
 - **Catch it:** Ask who or what is missing from the sample.
 - **Not to be confused with:** Availability heuristic, about what comes to mind rather than what got filtered out.
-- **Evidence:** Solid
+- **Evidence:** Solid. It follows from how the sample was filtered.
+- **Source:** Brown and others 1992, on investment fund records <https://econpapers.repec.org/RePEc:oup:rfinst:v:5:y:1992:i:4:p:553-80>
 - **Spot it:** "Old appliances were built better. My grandmother's fridge is still running."
 
 ### Base-rate neglect
@@ -292,7 +299,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Assuming a positive test for a rare disease means you probably have it.
 - **Catch it:** Start from how often it happens, then adjust. Count in whole people, such as "10 of 1,000".
 - **Not to be confused with:** Conjunction fallacy, another way a good story beats the arithmetic.
-- **Evidence:** Solid
+- **Evidence:** Solid. Putting it as counts of people helps, though many still miss it.
+- **Source:** McDowell and Jacobs 2017, meta-analysis
 - **Spot it:** "He's quiet and loves puzzles, so he's far more likely a chess master than a shop worker."
 
 ### Conjunction fallacy
@@ -300,7 +308,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Rating "a flood caused by an earthquake" likelier than "a flood".
 - **Catch it:** Each extra detail can only lower the odds, however much it helps the story.
 - **Not to be confused with:** Base-rate neglect.
-- **Evidence:** Solid, though wording changes how often people do it.
+- **Evidence:** Solid for the classic example, though wording and design change how often people do it.
+- **Source:** Chandrashekar and others 2021, replication <https://open.lnu.se/index.php/metapsychology/article/view/2474>
 - **Spot it:** "She's passionate about the environment. She's more likely a teacher who campaigns on climate than just a teacher."
 
 ### Regression to the mean
@@ -308,7 +317,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** A player's record season is followed by an average one, and fame gets the blame.
 - **Catch it:** Ask whether you acted because things were unusually bad or good.
 - **Not to be confused with:** Gambler's fallacy. This needs no memory, only that luck doesn't usually repeat.
-- **Evidence:** Solid
+- **Evidence:** Solid. It is a property of statistics.
+- **Source:** Barnett and others 2005, review <https://pubmed.ncbi.nlm.nih.gov/15333621/>
 - **Spot it:** "I shout after their worst games and they always improve. Shouting works."
 
 ## Numbers, memory and first impressions
@@ -318,7 +328,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** A "was $200" tag makes $120 feel cheap.
 - **Catch it:** Make your own estimate before looking at theirs.
 - **Not to be confused with:** Framing effect, which changes the wording rather than the starting point.
-- **Evidence:** Solid
+- **Evidence:** Solid for numbers you consciously see. Unnoticed anchors have failed to replicate.
+- **Source:** Klein and others 2014, Many Labs replication <https://www.doi.org/10.1027/1864-9335/A000178>
 - **Spot it:** "They asked for $90,000 for that old van, so getting it for $40,000 felt like a steal."
 
 ### Framing effect
@@ -326,7 +337,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "90% survive" sounds better than "10% die".
 - **Catch it:** Restate it the opposite way and see if you still choose the same.
 - **Not to be confused with:** Anchoring.
-- **Evidence:** Solid
+- **Evidence:** Solid. Moderate in size.
+- **Source:** Kühberger 1998, meta-analysis of 136 studies
 - **Spot it:** "I'd never buy meat that's 25% fat, but this 75% lean one looks healthy."
 
 ### Availability heuristic
@@ -334,7 +346,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Fearing shark attacks more than the drive to the beach.
 - **Catch it:** Look up the actual frequency.
 - **Not to be confused with:** Anecdotal, where the story is offered as an argument.
-- **Evidence:** Solid
+- **Evidence:** Solid, though a replication of one classic test found a smaller effect.
+- **Source:** Replication record for Tversky and Kahneman 1973 <https://forrt.org/flora-replication-atlas/doi/10.1016/0010-0285(73)90033-9/>
 - **Spot it:** "After that week of crash coverage, flying is clearly getting more dangerous."
 
 ### Negativity bias
@@ -342,7 +355,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** One harsh comment outweighs ten kind ones.
 - **Catch it:** Count both sides on paper before judging.
 - **Not to be confused with:** Declinism, a belief about the direction of the world.
-- **Evidence:** Solid overall, varies by task.
+- **Evidence:** Solid overall, though good and bad are hard to compare fairly.
+- **Source:** Baumeister and others 2001, Bad Is Stronger Than Good <https://fbaum.unc.edu/teaching/articles/Baumeister_2001.pdf>
 - **Spot it:** "The review was nearly all praise, but it had one criticism, so I think I'm failing."
 
 ### Declinism
@@ -350,7 +364,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "Kids these days can't concentrate."
 - **Catch it:** Pick a measure and compare actual figures from both times.
 - **Not to be confused with:** Real decline, which does happen and can be measured.
-- **Evidence:** Mixed. More an umbrella term than a well-tested effect.
+- **Evidence:** Mixed. Well shown for beliefs about morality, less tested as a general effect.
+- **Source:** Mastroianni and Gilbert 2023, The illusion of moral decline <https://pmc.ncbi.nlm.nih.gov/articles/PMC10284688>
 - **Spot it:** "Music was good when I was young. Now it's all noise. Everything's getting worse."
 
 ### Hindsight bias
@@ -358,7 +373,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "It was obvious that company would fail."
 - **Catch it:** Write predictions down before the outcome, with how sure you are.
 - **Not to be confused with:** Outcome bias, which judges the decision rather than its predictability.
-- **Evidence:** Solid
+- **Evidence:** Solid. Trying to reduce it has mostly not worked.
+- **Source:** Guilbault and others 2004, meta-analysis
 - **Spot it:** "Of course they lost the match. Anyone could have seen that coming."
 
 ### Outcome bias
@@ -367,6 +383,7 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Catch it:** Rate the decision before you let yourself think about the result.
 - **Not to be confused with:** Hindsight bias.
 - **Evidence:** Solid
+- **Source:** Aiyer and others 2023, replication <https://pmc.ncbi.nlm.nih.gov/articles/PMC12372742>
 - **Spot it:** "He put all his savings on one stock and it tripled. Brilliant investor."
 
 ### Halo effect
@@ -374,7 +391,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Assuming a good-looking speaker is also honest.
 - **Catch it:** Score each quality separately.
 - **Not to be confused with:** Appeal to authority, an argument rather than an impression.
-- **Evidence:** Solid
+- **Evidence:** Solid. The link from good looks to other traits appears across cultures.
+- **Source:** Batres and Shiramizu, study across 45 countries <https://link.springer.com/article/10.1007/s12144-022-03575-0>
 - **Spot it:** "She's such a gifted singer. I'm sure her money advice is sound."
 
 ## Yourself
@@ -385,6 +403,7 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Catch it:** Test yourself against something outside your own opinion.
 - **Not to be confused with:** The meme of a confident "peak of stupidity" curve, which is not from the study.
 - **Evidence:** Disputed. Part of the pattern is a statistical artefact.
+- **Source:** Gignac and Zajenkowski 2020, in Intelligence
 - **Spot it:** "I watched two videos on wiring. Honestly, electricians overcomplicate it."
 
 ### Illusion of explanatory depth
@@ -392,7 +411,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Being sure you know how a zip works, then failing to describe it.
 - **Catch it:** Explain it step by step, out loud or on paper.
 - **Not to be confused with:** Curse of knowledge, the trouble of those who really do know.
-- **Evidence:** Solid
+- **Evidence:** Mixed. Found in follow-up work, but the instructions may inflate it.
+- **Source:** Rozenblit and Keil 2002, the original study
 - **Spot it:** "Sure I understand how tariffs affect prices. It's, well... you know. They just do."
 
 ### Curse of knowledge
@@ -400,7 +420,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** An expert skipping the step a beginner needs most.
 - **Catch it:** Try your explanation on someone new and watch where they stall.
 - **Not to be confused with:** Illusion of explanatory depth.
-- **Evidence:** Solid
+- **Evidence:** Mixed. A well-known lab demonstration in adults has been hard to reproduce.
+- **Source:** Ryskin and Brown-Schmidt 2014
 - **Spot it:** "I don't see why the instructions confused you. You just mount the volume and chmod it."
 
 ### Self-serving bias
@@ -408,7 +429,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "I aced it because I'm smart. I failed because the test was unfair."
 - **Catch it:** Explain your wins and losses with the same kinds of causes.
 - **Not to be confused with:** Fundamental attribution error, which is about explaining other people.
-- **Evidence:** Solid
+- **Evidence:** Solid. Weaker in some cultures and in people with depression.
+- **Source:** Mezulis and others 2004, meta-analysis of 266 studies
 - **Spot it:** "The garden thrived thanks to my skill. This year it died because of the weather."
 
 ### Optimism bias
@@ -416,7 +438,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "Most renovations overrun, but mine won't."
 - **Catch it:** Ask how it went for others in your position and assume you're typical.
 - **Not to be confused with:** Plain hopefulness, which doesn't claim better odds.
-- **Evidence:** Disputed. Some of it comes from how it was measured, though underestimating your own project times is well documented.
+- **Evidence:** Disputed. Some of it may come from how it was measured.
+- **Source:** Harris and others 2017 <https://pmc.ncbi.nlm.nih.gov/articles/PMC5344342>
 - **Spot it:** "Half of new cafés close early, but that won't happen to me."
 
 ### Spotlight effect
@@ -424,7 +447,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Thinking the whole room saw the stain on your shirt.
 - **Catch it:** Recall how much you noticed about others today.
 - **Not to be confused with:** Self-serving bias.
-- **Evidence:** Solid
+- **Evidence:** Thin. I found no large replication of the original experiments.
+- **Source:** Gilovich and others 2000, the original study <https://pubmed.ncbi.nlm.nih.gov/10707330/>
 - **Spot it:** "I stumbled over one word in my talk. Everyone will be thinking about it all week."
 
 ### Barnum effect
@@ -432,7 +456,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "You like company but sometimes need time alone."
 - **Catch it:** Ask whether it would fit most people you know.
 - **Not to be confused with:** Confirmation bias, which helps it along by remembering the hits.
-- **Evidence:** Solid
+- **Evidence:** Solid, though much of the research is old.
+- **Source:** Dickson and Kelly 1985, review <https://cortecs.org/wp-content/uploads/2014/12/the-barnum-effect-in-personality-assessment-a-review-of-the-literature.pdf>
 - **Spot it:** "My horoscope said I sometimes doubt myself. It knows me so well."
 
 ## Other people and groups
@@ -442,7 +467,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "He cut me off because he's a jerk", not because he's rushing to hospital.
 - **Catch it:** Ask what would make you do the same thing.
 - **Not to be confused with:** Self-serving bias.
-- **Evidence:** Mixed. Strength depends on culture and setting.
+- **Evidence:** Mixed. Depends on culture and on how obvious the situation is.
+- **Source:** Choi and Nisbett 1998 <https://deepblue.lib.umich.edu/handle/2027.42/68364>
 - **Spot it:** "She didn't reply all day. She's just an inconsiderate person."
 
 ### In-group bias
@@ -450,7 +476,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Forgiving a foul by your team that would enrage you from the other.
 - **Catch it:** Swap the groups and judge again.
 - **Not to be confused with:** Groupthink, which is about how a group decides.
-- **Evidence:** Solid
+- **Evidence:** Solid. Small to medium in size for cooperation.
+- **Source:** Balliet and others 2014, meta-analysis <https://dare.uva.nl/id/6a43594a-d6ad-40d8-87f3-4f3c413629f2>
 - **Spot it:** "When our side bends the rules it's clever. When theirs does it, it's cheating."
 
 ### Groupthink
@@ -458,7 +485,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Everyone nodding through a plan several privately think is flawed.
 - **Catch it:** Ask for objections before opinions, or give someone the job of disagreeing.
 - **Not to be confused with:** Bandwagon, a single person treating popularity as proof.
-- **Evidence:** Mixed. The full theory has limited experimental support.
+- **Evidence:** Mixed. Only parts of the theory have held up in tests.
+- **Source:** Aldag and Fuller 1993, Beyond Fiasco <https://web.mit.edu/writing/2012/Grad_Summary_Readings/beyond_fiasco_final.pdf>
 - **Spot it:** "I had concerns, but everyone seemed so keen that I didn't want to spoil it."
 
 ### Just-world hypothesis
@@ -466,7 +494,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** "If they're poor, they must not have tried."
 - **Catch it:** Ask how much luck and circumstance played a part.
 - **Not to be confused with:** Fundamental attribution error.
-- **Evidence:** Mixed
+- **Evidence:** Mixed. Blaming victims has been found inconsistently in later studies.
+- **Source:** Dawtry and others 2020, meta-analysis <https://pmc.ncbi.nlm.nih.gov/articles/PMC7506872>
 - **Spot it:** "He got scammed? Well, he must have been greedy. It doesn't happen to sensible people."
 
 ## Deciding and acting
@@ -476,7 +505,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Sitting through a bad film because you paid for it.
 - **Catch it:** Ask whether you would start this today, from where you are.
 - **Not to be confused with:** Sensibly finishing something because the remaining cost is worth the result.
-- **Evidence:** Solid
+- **Evidence:** Solid. Size depends on the kind of decision.
+- **Source:** Roth and others 2015, meta-analysis <https://link.springer.com/article/10.1007/s40685-014-0014-8>
 - **Spot it:** "We've put four years into this relationship. We can't stop now."
 
 ### Status quo bias
@@ -484,7 +514,8 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Example:** Keeping a costly phone plan you would never choose today.
 - **Catch it:** Imagine you were on the alternative. Would you switch to this?
 - **Not to be confused with:** Appeal to tradition, which argues from age.
-- **Evidence:** Solid
+- **Evidence:** Solid. A replication found it in three of four scenarios.
+- **Source:** Xiao and others 2021, replication <https://doi.org/10.15626/mp.2020.2470>
 - **Spot it:** "The other bank is better in every way, but I'll just stay where I am."
 
 ### Reactance
@@ -493,4 +524,5 @@ Evidence labels are a first pass. Only backfire, Dunning-Kruger and optimism bia
 - **Catch it:** Ask what you would choose if no one had told you anything.
 - **Not to be confused with:** Backfire effect, which is about beliefs after correction.
 - **Evidence:** Solid
+- **Source:** Rains 2013, meta-analysis <https://academic.oup.com/hcr/article-abstract/39/1/47/4093682>
 - **Spot it:** "I was going to wear the helmet until the sign ordered me to."

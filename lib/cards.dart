@@ -6,6 +6,8 @@ class Flashcard {
       catchIt = fields['Catch it'] ?? '',
       notToBeConfusedWith = fields['Not to be confused with'] ?? '',
       evidence = fields['Evidence'],
+      source = _citation(fields['Source']),
+      sourceUrl = _link.firstMatch(fields['Source'] ?? '')?.group(1),
       spotIt = _unquote(fields['Spot it'] ?? '');
 
   final String name;
@@ -13,6 +15,12 @@ class Flashcard {
   final String group;
   final String means, example, catchIt, notToBeConfusedWith, spotIt;
   final String? evidence;
+
+  /// Where to check [evidence]: a citation, and its address when there is one.
+  final String? source, sourceUrl;
+
+  static final _link = RegExp(r'\s*<(https?://[^>]+)>');
+  static String? _citation(String? s) => s?.replaceFirst(_link, '');
 
   /// A scenario that is one plain quotation reads better without its marks.
   static String _unquote(String s) {

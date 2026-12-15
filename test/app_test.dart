@@ -27,7 +27,12 @@ void main() {
       final parts = [c.group, c.means, c.example, c.catchIt, c.notToBeConfusedWith, c.spotIt];
       expect(parts.every((p) => p.isNotEmpty), isTrue, reason: c.name);
       expect(c.evidence != null, c.category == Category.bias, reason: c.name);
+      expect(c.source != null, c.category == Category.bias, reason: c.name);
+      expect(c.source?.contains('<') ?? false, isFalse, reason: c.name);
     }
+    final anchoring = cards.firstWhere((c) => c.name == 'Anchoring');
+    expect(anchoring.source, 'Klein and others 2014, Many Labs replication');
+    expect(anchoring.sourceUrl, 'https://www.doi.org/10.1027/1864-9335/A000178');
     // One plain quotation loses its marks; a dialogue keeps them.
     expect(cards.firstWhere((c) => c.name == 'Straw man').spotIt, startsWith('Ana'));
     expect(cards.firstWhere((c) => c.name == 'Motte-and-bailey').spotIt, startsWith('"All news'));
