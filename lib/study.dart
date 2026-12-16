@@ -59,7 +59,10 @@ class Progress {
 
 /// How soon a card returns, by rating: after this many other cards, or after this much time away,
 /// whichever comes first.
-const cardGap = {1: 3, 2: 6, 3: 12, 4: 30, 5: 80};
+const cardGap = {1: 8, 2: 14, 3: 24, 4: 45, 5: 100};
+
+/// When a shaky card is due and there are new cards too, the chance of showing a new one first.
+const freshShare = 0.4;
 const timeGap = {
   1: Duration(hours: 4),
   2: Duration(days: 1),
@@ -154,8 +157,10 @@ class StudyStore extends ChangeNotifier {
     seen.sort((a, b) => b.$3.compareTo(a.$3));
 
     // Shaky cards that are due come first, then strong ones that are badly overdue, then new ones.
+    // New cards still cut in ahead of due shaky ones some of the time, for breadth.
+    final skipDue = fresh.isNotEmpty && _random.nextDouble() < freshShare;
     for (final (item, due, _) in seen) {
-      if (due >= 1 && _progress[item.key]!.rating <= 3) return item;
+      if (!skipDue && due >= 1 && _progress[item.key]!.rating <= 3) return item;
     }
     for (final (item, due, _) in seen) {
       if (due >= 2) return item;

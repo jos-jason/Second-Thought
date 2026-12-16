@@ -52,7 +52,28 @@ void main() {
       if (i > 0 && item == shown.first) break;
     }
     expect(shown.last, shown.first);
-    expect(shown.length - 1, inInclusiveRange(3, 4));
+    expect(shown.length - 1, inInclusiveRange(8, 25));
+  });
+
+  test('new cards keep turning up while weak ones are waiting', () async {
+    final store = await newStore();
+    final pool = itemsFor(cards, null, Mode.names);
+    final recent = <String>[];
+    final weak = <StudyItem>[];
+    var fresh = 0, repeats = 0;
+    for (var i = 0; i < 60; i++) {
+      final item = store.pick(pool, recent: recent);
+      recent.add(item.card.name);
+      if (weak.contains(item)) {
+        repeats++;
+      } else {
+        fresh++;
+      }
+      if (i < 10) weak.add(item);
+      store.rate(item, 1);
+    }
+    expect(fresh, greaterThan(20));
+    expect(repeats, greaterThan(5));
   });
 
   test('neither side of a card follows the other', () async {
